@@ -1,0 +1,28 @@
+# Secrets et configurations sensibles
+*.env
+*.key
+*.pem
+.env.local
+config/secrets.yml
+README.md.edtz
+
+# Dossiers de dépendances
+node_modules/
+vendor/
+__pycache__/
+.venv/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
